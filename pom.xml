@@ -64,6 +64,8 @@ POSSIBILITY OF SUCH DAMAGE.
     <build.docker.dockerBuild.restPort>24612</build.docker.dockerBuild.restPort>
     <build.docker.dockerBuild.uiPort>24602</build.docker.dockerBuild.uiPort>
     
+    <!-- Needs lockss-legacy repository for lockss-plugins -->
+    <repository.enabled.lockss-legacy>true</repository.enabled.lockss-legacy>
   </properties>
 
   <dependencies>
